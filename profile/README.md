@@ -20,7 +20,7 @@ Choose a repository for your application and see its README for requirements, se
 
 ### SDKs & integrations
 
-[Laravel](https://github.com/4jawaly-api/4jawaly-laravel-SDK) · [Lumen](https://github.com/4jawaly-api/sms4jawaly-lumen) · [Python](https://github.com/4jawaly-api/sms4jawaly-py) · [Java](https://github.com/4jawaly-api/sms4jawaly-java)
+[Laravel](https://github.com/4jawaly-api/4jawaly-laravel-SDK) · [Lumen](https://github.com/4jawaly-api/sms4jawaly-lumen) · [Java](https://github.com/4jawaly-api/sms4jawaly-java)
 
 ### Tools
 
